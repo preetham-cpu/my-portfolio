@@ -44,6 +44,53 @@ STUDENT = {
 			"stack": ["Python", "Machine Learning", "NLP"],
 			"type": "TEXT ANALYTICS · NLP",
 		},
+		{
+					"number": "04",
+					"name": "Fast-tag-simulator",
+					"summary": "The FASTag Toll Plaza Automated Toll Deduction Simulator is a web-based application designed to simulate an intelligent electronic toll collection system using RFID-based FASTag technology. It provides a centralized dashboard to monitor toll plaza operations, vehicle movements, wallet balances, transactions, and toll revenue in real time..",
+					"stack": ["Java 17+", "Spring Boot 3.4", "HTML", "CSS", "JavaScript", "H2 Database", "Apache Maven", "REST API", "Apache Tomcat", "Render (Deployment)"],
+					"type": "TOLL PLAZA · DIGITAL SYSTEM",
+					"category": "APPLICATION",
+					"problem": "Traditional toll collection systems often face challenges such as traffic congestion, manual payment delays, inefficient transaction management, and limited real-time monitoring. These issues can increase vehicle waiting times and reduce the overall efficiency of toll plaza operations.",
+					"approach": "A web-based toll plaza simulator demonstrating automated toll collection, efficient transaction management, and real-time operational monitoring.",
+					"workflow": ["1. Vehicle Registration", "FASTag Identification", "Vehicle Validation", "Toll Calculation", "Wallet Balance Verification", "Automatic Toll Deduction", "Gate Access Simulation", "Transaction Management", "Database Storage", "Real-Time Dashboard Monitoring"],
+					"contribution": "The project contributes to smarter toll plaza management by demonstrating automated FASTag-based toll collection, reducing manual intervention, improving vehicle processing efficiency, enabling simulated cashless transactions, providing centralized wallet and transaction management, and supporting real-time monitoring of toll revenue and traffic scenarios through an interactive dashboard.",
+					"github_url": "https://github.com/preetham-cpu/fastag-toll-simulator.git", "demo_url": "https://fastag-toll-simulator-1.onrender.com/",
+				},
+		
+		{
+		  "number": "05",
+		  "name": "Viva-X-Project-Simulator",
+		  "summary": "Viva-X is an AI-powered project viva simulator that allows students to upload their project documentation and generate progressively challenging viva questions. It helps students prepare for technical project evaluations by covering architecture, implementation choices, technologies, limitations, testing, and future improvements.",
+		  "stack": [
+			"Python",
+			"Streamlit",
+			"Groq API",
+			"Large Language Models (LLM)",
+			"Plotly",
+			"Pandas",
+			"Python-dotenv"
+		  ],
+		  "type": "AI · EDUCATION · VIVA SIMULATOR",
+		  "category": "APPLICATION",
+		  "problem": "Students often struggle to prepare for project viva examinations due to limited access to personalized technical questioning and realistic evaluation environments. Traditional preparation methods may not adequately cover project architecture, implementation decisions, technology selection, limitations, testing, and future enhancements.",
+		  "approach": "An AI-powered web application that analyzes uploaded project documentation and generates context-aware, progressively challenging viva questions to provide an interactive and structured project evaluation experience.",
+		  "workflow": [
+			"1. Document Upload",
+			"Project Documentation Processing",
+			"Content Analysis",
+			"AI-Based Question Generation",
+			"Progressive Difficulty Selection",
+			"Interactive Viva Session",
+			"Technical Question Evaluation",
+			"Performance Analysis",
+			"Feedback Generation",
+			"Result Visualization"
+		  ],
+		  "contribution": "The project contributes to AI-powered academic preparation by providing personalized viva practice, automated technical question generation, progressive difficulty levels, and structured project evaluation. It helps students identify knowledge gaps, improve technical understanding, build confidence, and prepare more effectively for academic project demonstrations and evaluations.",
+		  "github_url": "https://github.com/preetham-cpu/viva-x",
+		  "demo_url": "https://viva-x-trtnv3egvvrltkgcuj7auj.streamlit.app/"
+		}
 	],
 	"certifications": [
 		"Infosys Springboard: Introduction to Unix",
